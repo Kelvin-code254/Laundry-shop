@@ -80,8 +80,16 @@ function sendToWhatsApp() {
     const total = document.getElementById('total-amount').textContent;
     message += `\n*Total Amount: Ksh ${total}*\n\n`;
     
-    // Add prompt for customer details
-    message += 'Please add your Name and Pick-up Address below:\nName:\nAddress:';
+    // Read customer-provided name and address (if any)
+    const customerName = document.getElementById('customer-name') ? document.getElementById('customer-name').value.trim() : '';
+    const customerAddress = document.getElementById('customer-address') ? document.getElementById('customer-address').value.trim() : '';
+
+    if (customerName || customerAddress) {
+        message += `Name: ${customerName}\nAddress: ${customerAddress}`;
+    } else {
+        // Fallback prompt if user didn't fill the fields
+        message += 'Please add your Name and Pick-up Address below:\nName:\nAddress:';
+    }
 
     // Encode message for URL
     const encodedMessage = encodeURIComponent(message);

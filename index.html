@@ -71,6 +71,14 @@
                     </div>
                 </div>
             </div>
+            <div class="customer-details">
+                <label for="customer-name">Name</label>
+                <input type="text" id="customer-name" placeholder="Your name">
+
+                <label for="customer-address">Pick-up Address</label>
+                <textarea id="customer-address" rows="2" placeholder="Your pick-up address"></textarea>
+            </div>
+
             <div class="order-summary">
                 <h3>Total: Ksh <span id="total-amount">0</span></h3>
                 <button class="whatsapp-button" onclick="sendToWhatsApp()">Confirm Order & Send to WhatsApp</button>
@@ -87,7 +95,7 @@
                 </div>
                 <div class="contact">
                     <h3>Contact</h3>
-                    <p>Phone: +254 798 684 593</p>
+                    <p>Phone: <a href="tel:+254798684593">+254 798 684 593</a></p>
                 </div>
             </div>
             <div class="copyright">

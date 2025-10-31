@@ -131,6 +131,29 @@ header .container {
     text-align: center;
 }
 
+.customer-details {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+    max-width: 520px;
+    margin: 0.75rem auto 0;
+    text-align: left;
+}
+
+.customer-details label {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.customer-details input,
+.customer-details textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
 .whatsapp-button {
     background-color: #25d366;
     color: white;
