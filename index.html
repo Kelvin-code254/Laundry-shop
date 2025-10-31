@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh & Clean Laundry Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">Fresh & Clean</h1>
+            <button class="cta-button" onclick="scrollToServices()">Book via WhatsApp</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Fast, Affordable, and Fresh Laundry Service</h2>
+            <p>We provide professional laundry services in your area with quick turnaround times and competitive prices. Experience the convenience of our door-to-door laundry service today!</p>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Our Services & Pricing</h2>
+            <div class="service-items">
+                <div class="service-item">
+                    <span>Fluffy Carpet</span>
+                    <span>Ksh 250</span>
+                    <div class="quantity-control">
+                        <button onclick="decrementQuantity('carpet')">-</button>
+                        <input type="number" id="carpet-quantity" value="0" min="0" onchange="validateQuantity(this)">
+                        <button onclick="incrementQuantity('carpet')">+</button>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <span>Full Basket</span>
+                    <span>Ksh 300</span>
+                    <div class="quantity-control">
+                        <button onclick="decrementQuantity('basket')">-</button>
+                        <input type="number" id="basket-quantity" value="0" min="0" onchange="validateQuantity(this)">
+                        <button onclick="incrementQuantity('basket')">+</button>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <span>Duvet 4x6</span>
+                    <span>Ksh 300</span>
+                    <div class="quantity-control">
+                        <button onclick="decrementQuantity('duvet4x6')">-</button>
+                        <input type="number" id="duvet4x6-quantity" value="0" min="0" onchange="validateQuantity(this)">
+                        <button onclick="incrementQuantity('duvet4x6')">+</button>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <span>Duvet 5x6</span>
+                    <span>Ksh 350</span>
+                    <div class="quantity-control">
+                        <button onclick="decrementQuantity('duvet5x6')">-</button>
+                        <input type="number" id="duvet5x6-quantity" value="0" min="0" onchange="validateQuantity(this)">
+                        <button onclick="incrementQuantity('duvet5x6')">+</button>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <span>Jackets</span>
+                    <span>Ksh 40</span>
+                    <div class="quantity-control">
+                        <button onclick="decrementQuantity('jacket')">-</button>
+                        <input type="number" id="jacket-quantity" value="0" min="0" onchange="validateQuantity(this)">
+                        <button onclick="incrementQuantity('jacket')">+</button>
+                    </div>
+                </div>
+            </div>
+            <div class="order-summary">
+                <h3>Total: Ksh <span id="total-amount">0</span></h3>
+                <button class="whatsapp-button" onclick="sendToWhatsApp()">Confirm Order & Send to WhatsApp</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="operating-hours">
+                    <h3>Operating Hours</h3>
+                    <p>Monday - Saturday: 8:00 AM - 6:00 PM</p>
+                </div>
+                <div class="contact">
+                    <h3>Contact</h3>
+                    <p>Phone: +254 712 345 678</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Fresh & Clean Laundry Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
